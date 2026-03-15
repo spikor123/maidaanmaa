@@ -1,16 +1,19 @@
-# React + Vite
+# Maidaan MMA
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, premium landing page for **Maidaan MMA Academy** in Pune, India. 
+Built using **React** and **Vite** with a high-performance, dark-mode aesthetic.
 
-Currently, two official plugins are available:
+## Features
+- **Dynamic Hero Section:** Featuring the "Art of War" identity.
+- **Interactive Schedule:** Responsive weekly timetable with discipline filters.
+- **Instructors Section:** Clean, text-based cards for coach profiles.
+- **Lead Recovery Form:** Custom-styled 7-Day Trial application.
+- **Fully Responsive:** Optimized for mobile and desktop browsing.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Deployment
+Live at: [https://spikor123.github.io/maidaanmaa](https://spikor123.github.io/maidaanmaa)
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Local Development
+1. Clone the repo
+2. `npm install`
+3. `npm run dev`

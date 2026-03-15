@@ -1,0 +1,189 @@
+.schedule-section {
+  background-color: var(--bg-color);
+  color: white;
+}
+
+.schedule-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: var(--surface-color);
+  border-radius: 12px;
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.day-selector {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 1rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.day-selector::-webkit-scrollbar {
+  display: none;
+}
+
+.day-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  font-family: 'Inter Tight', sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.day-btn:hover {
+  color: white;
+}
+
+.day-btn.active {
+  color: var(--accent-color);
+  position: relative;
+}
+
+.day-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -17px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: var(--accent-color);
+}
+
+.class-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.class-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  background: var(--surface-hover);
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+  border-left: 4px solid transparent;
+}
+
+.level-col {
+  margin: 0 1rem;
+}
+
+
+.class-card:hover {
+  transform: translateX(5px);
+  border-left-color: var(--accent-color);
+  background: #252528;
+}
+
+.time-col {
+  width: 120px;
+}
+
+.time {
+  font-family: 'Inter Tight', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: white;
+}
+
+.info-col {
+  flex: 1;
+}
+
+.class-name {
+  font-size: 1.2rem;
+  color: white;
+  margin-bottom: 0.2rem;
+}
+
+.instructor {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.level-badge {
+  padding: 0.3rem 0.8rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+}
+
+.level-badge.all-levels {
+  color: #4CAF50;
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.level-badge.advanced {
+  color: #FF9800;
+  background: rgba(255, 152, 0, 0.1);
+}
+
+.level-badge.pro, .level-badge.elite {
+  color: var(--accent-color);
+  background: rgba(209, 28, 28, 0.1);
+}
+
+.level-badge.invite-only {
+  color: #9C27B0;
+  background: rgba(156, 39, 176, 0.1);
+}
+
+.level-badge.kids {
+  color: #03A9F4;
+  background: rgba(3, 169, 244, 0.1);
+}
+
+.book-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: 'Inter Tight', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+}
+
+.book-btn:hover {
+  background: white;
+  color: var(--bg-color);
+}
+
+@media (max-width: 768px) {
+  .class-card {
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.2rem;
+  }
+  
+  .time-col {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+  
+  .action-col {
+    width: 100%;
+    margin-top: 1rem;
+  }
+  
+  .book-btn {
+    width: 100%;
+  }
+}
